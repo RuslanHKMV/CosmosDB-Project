@@ -96,7 +96,14 @@
             this.comboBox_ResultT9 = new System.Windows.Forms.ComboBox();
             this.btn_getDBsT9 = new System.Windows.Forms.Button();
             this.tabPage4 = new System.Windows.Forms.TabPage();
+            this.groupBox14 = new System.Windows.Forms.GroupBox();
+            this.btn_SaveDriverDataIntoCloud = new System.Windows.Forms.Button();
+            this.textBox_ContainerNameT25 = new System.Windows.Forms.TextBox();
+            this.textBox_DataBaseNameT25 = new System.Windows.Forms.TextBox();
+            this.label19 = new System.Windows.Forms.Label();
+            this.label20 = new System.Windows.Forms.Label();
             this.groupBox12 = new System.Windows.Forms.GroupBox();
+            this.textBox_T20 = new System.Windows.Forms.TextBox();
             this.btn_T20 = new System.Windows.Forms.Button();
             this.groupBox11 = new System.Windows.Forms.GroupBox();
             this.comboBox_T19EX2Output = new System.Windows.Forms.ComboBox();
@@ -105,7 +112,20 @@
             this.textBox_T19EX1 = new System.Windows.Forms.TextBox();
             this.comboBox_T19EX1Output = new System.Windows.Forms.ComboBox();
             this.btn_T19Ex1 = new System.Windows.Forms.Button();
-            this.textBox_T20 = new System.Windows.Forms.TextBox();
+            this.tabPage5 = new System.Windows.Forms.TabPage();
+            this.groupBox16 = new System.Windows.Forms.GroupBox();
+            this.radioButton_Replace = new System.Windows.Forms.RadioButton();
+            this.radioButton_Delete = new System.Windows.Forms.RadioButton();
+            this.radioButton_Insert = new System.Windows.Forms.RadioButton();
+            this.btn_PerformSelectedAction = new System.Windows.Forms.Button();
+            this.groupBox15 = new System.Windows.Forms.GroupBox();
+            this.richTextBox_JsonData = new System.Windows.Forms.RichTextBox();
+            this.btn_LoadJsonIntoScreen = new System.Windows.Forms.Button();
+            this.groupBox13 = new System.Windows.Forms.GroupBox();
+            this.comboBox_ContainersOfSelectedDBT26 = new System.Windows.Forms.ComboBox();
+            this.comboBox_DBsT26 = new System.Windows.Forms.ComboBox();
+            this.btn_GetDBNamesT26 = new System.Windows.Forms.Button();
+            this.label18 = new System.Windows.Forms.Label();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
             this.groupBox2.SuspendLayout();
@@ -123,8 +143,13 @@
             this.groupBox6.SuspendLayout();
             this.groupBox5.SuspendLayout();
             this.tabPage4.SuspendLayout();
+            this.groupBox14.SuspendLayout();
             this.groupBox12.SuspendLayout();
             this.groupBox11.SuspendLayout();
+            this.tabPage5.SuspendLayout();
+            this.groupBox16.SuspendLayout();
+            this.groupBox15.SuspendLayout();
+            this.groupBox13.SuspendLayout();
             this.SuspendLayout();
             // 
             // tabControl1
@@ -133,6 +158,7 @@
             this.tabControl1.Controls.Add(this.tabPage2);
             this.tabControl1.Controls.Add(this.tabPage3);
             this.tabControl1.Controls.Add(this.tabPage4);
+            this.tabControl1.Controls.Add(this.tabPage5);
             this.tabControl1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tabControl1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tabControl1.Location = new System.Drawing.Point(0, 0);
@@ -839,6 +865,7 @@
             // tabPage4
             // 
             this.tabPage4.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("tabPage4.BackgroundImage")));
+            this.tabPage4.Controls.Add(this.groupBox14);
             this.tabPage4.Controls.Add(this.groupBox12);
             this.tabPage4.Controls.Add(this.groupBox11);
             this.tabPage4.Location = new System.Drawing.Point(4, 38);
@@ -848,6 +875,67 @@
             this.tabPage4.TabIndex = 3;
             this.tabPage4.Text = "| Functions |";
             this.tabPage4.UseVisualStyleBackColor = true;
+            // 
+            // groupBox14
+            // 
+            this.groupBox14.Controls.Add(this.btn_SaveDriverDataIntoCloud);
+            this.groupBox14.Controls.Add(this.textBox_ContainerNameT25);
+            this.groupBox14.Controls.Add(this.textBox_DataBaseNameT25);
+            this.groupBox14.Controls.Add(this.label19);
+            this.groupBox14.Controls.Add(this.label20);
+            this.groupBox14.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox14.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.groupBox14.Location = new System.Drawing.Point(8, 303);
+            this.groupBox14.Name = "groupBox14";
+            this.groupBox14.Size = new System.Drawing.Size(1354, 373);
+            this.groupBox14.TabIndex = 19;
+            this.groupBox14.TabStop = false;
+            this.groupBox14.Text = "T25";
+            // 
+            // btn_SaveDriverDataIntoCloud
+            // 
+            this.btn_SaveDriverDataIntoCloud.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btn_SaveDriverDataIntoCloud.Location = new System.Drawing.Point(75, 207);
+            this.btn_SaveDriverDataIntoCloud.Name = "btn_SaveDriverDataIntoCloud";
+            this.btn_SaveDriverDataIntoCloud.Size = new System.Drawing.Size(346, 62);
+            this.btn_SaveDriverDataIntoCloud.TabIndex = 10;
+            this.btn_SaveDriverDataIntoCloud.Text = "Create Data in Cloud";
+            this.btn_SaveDriverDataIntoCloud.UseVisualStyleBackColor = true;
+            this.btn_SaveDriverDataIntoCloud.Click += new System.EventHandler(this.btn_SaveDriverDataIntoCloud_Click);
+            // 
+            // textBox_ContainerNameT25
+            // 
+            this.textBox_ContainerNameT25.Location = new System.Drawing.Point(140, 118);
+            this.textBox_ContainerNameT25.Name = "textBox_ContainerNameT25";
+            this.textBox_ContainerNameT25.Size = new System.Drawing.Size(337, 35);
+            this.textBox_ContainerNameT25.TabIndex = 9;
+            // 
+            // textBox_DataBaseNameT25
+            // 
+            this.textBox_DataBaseNameT25.Location = new System.Drawing.Point(140, 52);
+            this.textBox_DataBaseNameT25.Name = "textBox_DataBaseNameT25";
+            this.textBox_DataBaseNameT25.Size = new System.Drawing.Size(337, 35);
+            this.textBox_DataBaseNameT25.TabIndex = 8;
+            // 
+            // label19
+            // 
+            this.label19.AutoSize = true;
+            this.label19.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label19.Location = new System.Drawing.Point(17, 118);
+            this.label19.Name = "label19";
+            this.label19.Size = new System.Drawing.Size(117, 29);
+            this.label19.TabIndex = 6;
+            this.label19.Text = "Container";
+            // 
+            // label20
+            // 
+            this.label20.AutoSize = true;
+            this.label20.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label20.Location = new System.Drawing.Point(17, 52);
+            this.label20.Name = "label20";
+            this.label20.Size = new System.Drawing.Size(115, 29);
+            this.label20.TabIndex = 3;
+            this.label20.Text = "Database";
             // 
             // groupBox12
             // 
@@ -862,6 +950,13 @@
             this.groupBox12.TabIndex = 18;
             this.groupBox12.TabStop = false;
             this.groupBox12.Text = "Find Databases T20";
+            // 
+            // textBox_T20
+            // 
+            this.textBox_T20.Location = new System.Drawing.Point(138, 185);
+            this.textBox_T20.Name = "textBox_T20";
+            this.textBox_T20.Size = new System.Drawing.Size(362, 35);
+            this.textBox_T20.TabIndex = 17;
             // 
             // btn_T20
             // 
@@ -907,7 +1002,7 @@
             this.btn_T19Ex2.Name = "btn_T19Ex2";
             this.btn_T19Ex2.Size = new System.Drawing.Size(241, 44);
             this.btn_T19Ex2.TabIndex = 15;
-            this.btn_T19Ex2.Text = "Get DBs for T19 Ex1";
+            this.btn_T19Ex2.Text = "Get DBs for T19 Ex2";
             this.btn_T19Ex2.UseVisualStyleBackColor = true;
             this.btn_T19Ex2.Click += new System.EventHandler(this.btn_T19Ex2_Click);
             // 
@@ -946,12 +1041,159 @@
             this.btn_T19Ex1.UseVisualStyleBackColor = true;
             this.btn_T19Ex1.Click += new System.EventHandler(this.btn_T19Ex1_Click);
             // 
-            // textBox_T20
+            // tabPage5
             // 
-            this.textBox_T20.Location = new System.Drawing.Point(138, 185);
-            this.textBox_T20.Name = "textBox_T20";
-            this.textBox_T20.Size = new System.Drawing.Size(362, 35);
-            this.textBox_T20.TabIndex = 17;
+            this.tabPage5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
+            this.tabPage5.Controls.Add(this.groupBox16);
+            this.tabPage5.Controls.Add(this.groupBox15);
+            this.tabPage5.Controls.Add(this.groupBox13);
+            this.tabPage5.Location = new System.Drawing.Point(4, 38);
+            this.tabPage5.Name = "tabPage5";
+            this.tabPage5.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage5.Size = new System.Drawing.Size(1370, 702);
+            this.tabPage5.TabIndex = 4;
+            this.tabPage5.Text = "| Task 26 |";
+            // 
+            // groupBox16
+            // 
+            this.groupBox16.Controls.Add(this.radioButton_Replace);
+            this.groupBox16.Controls.Add(this.radioButton_Delete);
+            this.groupBox16.Controls.Add(this.radioButton_Insert);
+            this.groupBox16.Controls.Add(this.btn_PerformSelectedAction);
+            this.groupBox16.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox16.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.groupBox16.Location = new System.Drawing.Point(11, 592);
+            this.groupBox16.Name = "groupBox16";
+            this.groupBox16.Size = new System.Drawing.Size(1356, 102);
+            this.groupBox16.TabIndex = 16;
+            this.groupBox16.TabStop = false;
+            this.groupBox16.Text = "User Data";
+            // 
+            // radioButton_Replace
+            // 
+            this.radioButton_Replace.AutoSize = true;
+            this.radioButton_Replace.Location = new System.Drawing.Point(448, 48);
+            this.radioButton_Replace.Name = "radioButton_Replace";
+            this.radioButton_Replace.Size = new System.Drawing.Size(128, 33);
+            this.radioButton_Replace.TabIndex = 15;
+            this.radioButton_Replace.TabStop = true;
+            this.radioButton_Replace.Text = "Replace";
+            this.radioButton_Replace.UseVisualStyleBackColor = true;
+            // 
+            // radioButton_Delete
+            // 
+            this.radioButton_Delete.AutoSize = true;
+            this.radioButton_Delete.Location = new System.Drawing.Point(259, 48);
+            this.radioButton_Delete.Name = "radioButton_Delete";
+            this.radioButton_Delete.Size = new System.Drawing.Size(109, 33);
+            this.radioButton_Delete.TabIndex = 14;
+            this.radioButton_Delete.TabStop = true;
+            this.radioButton_Delete.Text = "Delete";
+            this.radioButton_Delete.UseVisualStyleBackColor = true;
+            // 
+            // radioButton_Insert
+            // 
+            this.radioButton_Insert.AutoSize = true;
+            this.radioButton_Insert.Location = new System.Drawing.Point(76, 48);
+            this.radioButton_Insert.Name = "radioButton_Insert";
+            this.radioButton_Insert.Size = new System.Drawing.Size(97, 33);
+            this.radioButton_Insert.TabIndex = 13;
+            this.radioButton_Insert.TabStop = true;
+            this.radioButton_Insert.Text = "Insert";
+            this.radioButton_Insert.UseVisualStyleBackColor = true;
+            // 
+            // btn_PerformSelectedAction
+            // 
+            this.btn_PerformSelectedAction.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btn_PerformSelectedAction.Location = new System.Drawing.Point(939, 34);
+            this.btn_PerformSelectedAction.Name = "btn_PerformSelectedAction";
+            this.btn_PerformSelectedAction.Size = new System.Drawing.Size(389, 47);
+            this.btn_PerformSelectedAction.TabIndex = 12;
+            this.btn_PerformSelectedAction.Text = "Perform Action in Cloud";
+            this.btn_PerformSelectedAction.UseVisualStyleBackColor = true;
+            // 
+            // groupBox15
+            // 
+            this.groupBox15.Controls.Add(this.richTextBox_JsonData);
+            this.groupBox15.Controls.Add(this.btn_LoadJsonIntoScreen);
+            this.groupBox15.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox15.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.groupBox15.Location = new System.Drawing.Point(8, 126);
+            this.groupBox15.Name = "groupBox15";
+            this.groupBox15.Size = new System.Drawing.Size(1356, 460);
+            this.groupBox15.TabIndex = 15;
+            this.groupBox15.TabStop = false;
+            this.groupBox15.Text = "User Data";
+            this.groupBox15.Enter += new System.EventHandler(this.groupBox15_Enter);
+            // 
+            // richTextBox_JsonData
+            // 
+            this.richTextBox_JsonData.Location = new System.Drawing.Point(23, 46);
+            this.richTextBox_JsonData.Name = "richTextBox_JsonData";
+            this.richTextBox_JsonData.Size = new System.Drawing.Size(1305, 313);
+            this.richTextBox_JsonData.TabIndex = 11;
+            this.richTextBox_JsonData.Text = "";
+            // 
+            // btn_LoadJsonIntoScreen
+            // 
+            this.btn_LoadJsonIntoScreen.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btn_LoadJsonIntoScreen.Location = new System.Drawing.Point(23, 377);
+            this.btn_LoadJsonIntoScreen.Name = "btn_LoadJsonIntoScreen";
+            this.btn_LoadJsonIntoScreen.Size = new System.Drawing.Size(273, 47);
+            this.btn_LoadJsonIntoScreen.TabIndex = 10;
+            this.btn_LoadJsonIntoScreen.Text = "Load JSON File";
+            this.btn_LoadJsonIntoScreen.UseVisualStyleBackColor = true;
+            // 
+            // groupBox13
+            // 
+            this.groupBox13.Controls.Add(this.comboBox_ContainersOfSelectedDBT26);
+            this.groupBox13.Controls.Add(this.comboBox_DBsT26);
+            this.groupBox13.Controls.Add(this.btn_GetDBNamesT26);
+            this.groupBox13.Controls.Add(this.label18);
+            this.groupBox13.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox13.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.groupBox13.Location = new System.Drawing.Point(8, 6);
+            this.groupBox13.Name = "groupBox13";
+            this.groupBox13.Size = new System.Drawing.Size(1356, 114);
+            this.groupBox13.TabIndex = 3;
+            this.groupBox13.TabStop = false;
+            this.groupBox13.Text = "Databases and Containers in cloud";
+            // 
+            // comboBox_ContainersOfSelectedDBT26
+            // 
+            this.comboBox_ContainersOfSelectedDBT26.FormattingEnabled = true;
+            this.comboBox_ContainersOfSelectedDBT26.Location = new System.Drawing.Point(974, 61);
+            this.comboBox_ContainersOfSelectedDBT26.Name = "comboBox_ContainersOfSelectedDBT26";
+            this.comboBox_ContainersOfSelectedDBT26.Size = new System.Drawing.Size(357, 37);
+            this.comboBox_ContainersOfSelectedDBT26.TabIndex = 14;
+            // 
+            // comboBox_DBsT26
+            // 
+            this.comboBox_DBsT26.FormattingEnabled = true;
+            this.comboBox_DBsT26.Location = new System.Drawing.Point(318, 61);
+            this.comboBox_DBsT26.Name = "comboBox_DBsT26";
+            this.comboBox_DBsT26.Size = new System.Drawing.Size(357, 37);
+            this.comboBox_DBsT26.TabIndex = 13;
+            // 
+            // btn_GetDBNamesT26
+            // 
+            this.btn_GetDBNamesT26.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btn_GetDBNamesT26.Location = new System.Drawing.Point(26, 54);
+            this.btn_GetDBNamesT26.Name = "btn_GetDBNamesT26";
+            this.btn_GetDBNamesT26.Size = new System.Drawing.Size(273, 48);
+            this.btn_GetDBNamesT26.TabIndex = 10;
+            this.btn_GetDBNamesT26.Text = "Get DBs for T26";
+            this.btn_GetDBNamesT26.UseVisualStyleBackColor = true;
+            // 
+            // label18
+            // 
+            this.label18.AutoSize = true;
+            this.label18.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label18.Location = new System.Drawing.Point(695, 64);
+            this.label18.Name = "label18";
+            this.label18.Size = new System.Drawing.Size(255, 29);
+            this.label18.TabIndex = 3;
+            this.label18.Text = "Tables of Selected DB";
             // 
             // Form1
             // 
@@ -993,10 +1235,18 @@
             this.groupBox5.ResumeLayout(false);
             this.groupBox5.PerformLayout();
             this.tabPage4.ResumeLayout(false);
+            this.groupBox14.ResumeLayout(false);
+            this.groupBox14.PerformLayout();
             this.groupBox12.ResumeLayout(false);
             this.groupBox12.PerformLayout();
             this.groupBox11.ResumeLayout(false);
             this.groupBox11.PerformLayout();
+            this.tabPage5.ResumeLayout(false);
+            this.groupBox16.ResumeLayout(false);
+            this.groupBox16.PerformLayout();
+            this.groupBox15.ResumeLayout(false);
+            this.groupBox13.ResumeLayout(false);
+            this.groupBox13.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -1080,6 +1330,26 @@
         private System.Windows.Forms.GroupBox groupBox12;
         private System.Windows.Forms.Button btn_T20;
         private System.Windows.Forms.TextBox textBox_T20;
+        private System.Windows.Forms.TabPage tabPage5;
+        private System.Windows.Forms.GroupBox groupBox14;
+        private System.Windows.Forms.Button btn_SaveDriverDataIntoCloud;
+        private System.Windows.Forms.TextBox textBox_ContainerNameT25;
+        private System.Windows.Forms.TextBox textBox_DataBaseNameT25;
+        private System.Windows.Forms.Label label19;
+        private System.Windows.Forms.Label label20;
+        private System.Windows.Forms.GroupBox groupBox13;
+        private System.Windows.Forms.Button btn_GetDBNamesT26;
+        private System.Windows.Forms.Label label18;
+        private System.Windows.Forms.GroupBox groupBox16;
+        private System.Windows.Forms.RadioButton radioButton_Replace;
+        private System.Windows.Forms.RadioButton radioButton_Delete;
+        private System.Windows.Forms.RadioButton radioButton_Insert;
+        private System.Windows.Forms.Button btn_PerformSelectedAction;
+        private System.Windows.Forms.GroupBox groupBox15;
+        private System.Windows.Forms.RichTextBox richTextBox_JsonData;
+        private System.Windows.Forms.Button btn_LoadJsonIntoScreen;
+        private System.Windows.Forms.ComboBox comboBox_ContainersOfSelectedDBT26;
+        private System.Windows.Forms.ComboBox comboBox_DBsT26;
     }
 }
 

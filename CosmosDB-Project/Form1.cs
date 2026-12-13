@@ -9,6 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using CosmosDB_Project.Models;
 using Microsoft.Azure.Cosmos;
 using Microsoft.VisualStudio.Utilities;
 
@@ -731,6 +732,68 @@ namespace CosmosDB_Project
 
             return $"The following databases contain {maxTables} tables: {string.Join(" , ", topDatabases)}";
         }
-    
+
+        private void groupBox15_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private async void btn_SaveDriverDataIntoCloud_Click(object sender, EventArgs e)
+        {
+            string db = textBox_DataBaseNameT25.Text;
+            string container = textBox_ContainerNameT25.Text;
+
+            if (string.IsNullOrEmpty(db) || string.IsNullOrEmpty(container))
+            {
+                MessageBox.Show("Please enter both database and container names.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            Driver ruslan = new Driver
+            {
+                id = Guid.NewGuid().ToString(),
+                DriverName = "Ruslan",
+                YearsInService = 5,
+                Age = 30,
+                Passengers = new Passenger[]
+                {
+                    new Passenger { Name = "Alice", Age = 25, SpecialRequest = "Window seat" },
+                    new Passenger { Name = "Bob", Age = 28, SpecialRequest = "No special request" }
+                },
+                CabStations = new CabStation[]
+                {
+                    new CabStation { StationAddress = "123 Main St" },
+                    new CabStation { StationAddress = "456 Elm St" }
+                }
+            };
+
+            await SaveDriverDataIntoCloudAsync(db, container, ruslan);
+        }
+
+        private async Task SaveDriverDataIntoCloudAsync(string db, string container, Driver ruslan)
+        {
+            DatabaseResponse databaseResponse = await MyCosmosClient.CreateDatabaseIfNotExistsAsync(db);
+            System.Net.HttpStatusCode statusCode = databaseResponse.StatusCode;
+            if (statusCode == System.Net.HttpStatusCode.Created ||
+                statusCode == System.Net.HttpStatusCode.OK)
+            {
+                Database dbObj = databaseResponse.Database;
+                ContainerResponse containerResponse = await dbObj.CreateContainerIfNotExistsAsync(container, "/id");
+                System.Net.HttpStatusCode containerStatusCode = containerResponse.StatusCode;
+                if (containerStatusCode == System.Net.HttpStatusCode.Created ||
+                    containerStatusCode == System.Net.HttpStatusCode.OK)
+                {
+                    Microsoft.Azure.Cosmos.Container containerRefObj = containerResponse.Container;
+                    await containerRefObj.CreateItemAsync<Driver>(ruslan);
+                }
+                else
+                {
+                    MessageBox.Show("Error creating container: " + containerStatusCode.ToString(),
+                        "Error",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
+                }
+            }
+        }
     }
 }
